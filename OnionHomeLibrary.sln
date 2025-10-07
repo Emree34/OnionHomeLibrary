@@ -1,0 +1,83 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{DDCBCDEA-88E5-4652-8B05-4C87A936939C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{FC98F70F-EAD2-42A2-81E1-EEF45CBF8188}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.Domain", "Core\OnionHomeLibrary.Domain\OnionHomeLibrary.Domain.csproj", "{DCEEB4B7-7173-495A-A04E-85E2C2493592}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.Contract", "Core\OnionHomeLibrary.Contract\OnionHomeLibrary.Contract.csproj", "{D89739F8-EE75-4874-969C-E8A3B224B0AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.Application", "Core\OnionHomeLibrary.Application\OnionHomeLibrary.Application.csproj", "{8D20FD95-EF32-4DF5-A8E2-0111759E5625}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.InnerInfrastructure", "Infrastructure\OnionHomeLibrary.InnerInfrastructure\OnionHomeLibrary.InnerInfrastructure.csproj", "{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.OuterInfrastructure", "Infrastructure\OnionHomeLibrary.OuterInfrastructure\OnionHomeLibrary.OuterInfrastructure.csproj", "{65E5E300-5B4B-4955-B4F5-77BEB8371F43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.Persistence", "Infrastructure\OnionHomeLibrary.Persistence\OnionHomeLibrary.Persistence.csproj", "{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.ValidatorStructure", "Infrastructure\OnionHomeLibrary.ValidatorStructure\OnionHomeLibrary.ValidatorStructure.csproj", "{B48EC464-27CD-4F2A-B136-807EB6C77210}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnionHomeLibrary.WebUI", "Presentation\OnionHomeLibrary.WebUI\OnionHomeLibrary.WebUI.csproj", "{E8AC64B4-7605-4A43-8F93-B1FDA64F9877}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCEEB4B7-7173-495A-A04E-85E2C2493592}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCEEB4B7-7173-495A-A04E-85E2C2493592}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCEEB4B7-7173-495A-A04E-85E2C2493592}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCEEB4B7-7173-495A-A04E-85E2C2493592}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D89739F8-EE75-4874-969C-E8A3B224B0AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D89739F8-EE75-4874-969C-E8A3B224B0AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D89739F8-EE75-4874-969C-E8A3B224B0AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D89739F8-EE75-4874-969C-E8A3B224B0AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D20FD95-EF32-4DF5-A8E2-0111759E5625}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D20FD95-EF32-4DF5-A8E2-0111759E5625}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D20FD95-EF32-4DF5-A8E2-0111759E5625}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D20FD95-EF32-4DF5-A8E2-0111759E5625}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65E5E300-5B4B-4955-B4F5-77BEB8371F43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65E5E300-5B4B-4955-B4F5-77BEB8371F43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65E5E300-5B4B-4955-B4F5-77BEB8371F43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65E5E300-5B4B-4955-B4F5-77BEB8371F43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B48EC464-27CD-4F2A-B136-807EB6C77210}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B48EC464-27CD-4F2A-B136-807EB6C77210}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B48EC464-27CD-4F2A-B136-807EB6C77210}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B48EC464-27CD-4F2A-B136-807EB6C77210}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8AC64B4-7605-4A43-8F93-B1FDA64F9877}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8AC64B4-7605-4A43-8F93-B1FDA64F9877}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8AC64B4-7605-4A43-8F93-B1FDA64F9877}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8AC64B4-7605-4A43-8F93-B1FDA64F9877}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCEEB4B7-7173-495A-A04E-85E2C2493592} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D89739F8-EE75-4874-969C-E8A3B224B0AF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8D20FD95-EF32-4DF5-A8E2-0111759E5625} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B9356F1F-DB24-4B2D-9C99-A3CF61EE9128} = {DDCBCDEA-88E5-4652-8B05-4C87A936939C}
+		{65E5E300-5B4B-4955-B4F5-77BEB8371F43} = {DDCBCDEA-88E5-4652-8B05-4C87A936939C}
+		{2FAF7151-FAE1-4BB5-8EF5-E12AF3956AF3} = {DDCBCDEA-88E5-4652-8B05-4C87A936939C}
+		{B48EC464-27CD-4F2A-B136-807EB6C77210} = {DDCBCDEA-88E5-4652-8B05-4C87A936939C}
+		{E8AC64B4-7605-4A43-8F93-B1FDA64F9877} = {FC98F70F-EAD2-42A2-81E1-EEF45CBF8188}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {020C53D6-EB07-4566-B684-4D5A02FB8675}
+	EndGlobalSection
+EndGlobal

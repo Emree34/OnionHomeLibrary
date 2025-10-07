@@ -1,0 +1,6 @@
+@OnionHomeLibrary.WebUI_HostAddress = http://localhost:5206
+
+GET {{OnionHomeLibrary.WebUI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
